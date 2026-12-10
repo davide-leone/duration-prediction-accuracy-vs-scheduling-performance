@@ -66,7 +66,7 @@ Contains:
 * `22_04_train.parquet` – training subset
 * `22_04_test.parquet` – test subset
 
-These files correspond to the processed and enriched versions used throughout the experiments, after the chronological 70%/30% train-test split adopted in the paper.
+These files correspond to the processed and enriched versions used throughout the experiments, after the chronological 80%/20% train-test split adopted in the paper.
 
 ---
 
